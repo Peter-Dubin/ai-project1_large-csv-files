@@ -1,0 +1,22 @@
+{
+  "name": "large-csv-processor",
+  "version": "1.0.0",
+  "description": "Efficient CSV file processing for large datasets",
+  "main": "index.js",
+  "scripts": {
+    "generate": "node src/generateSales.js",
+    "report": "node src/generateReport.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["csv", "streams", "large-files", "data-processing"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
